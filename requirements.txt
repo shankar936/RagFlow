@@ -1,0 +1,11 @@
+fastapi[all]
+requests
+wikipedia-api
+sentence-transformers
+nltk
+ollama
+qdrant-client
+ragas 
+deepeval
+tika
+asyncio
